@@ -68,7 +68,7 @@ Click **Run** to execute your `app.py` and **Test** to grade it.
 
 ## Keep practicing
 
-- [Python Functions and Refactoring](https://github.com/4GeeksAcademy/python-functions-refactoring-exercises/blob/main/README.md): to review functions.
+- [Master Python: Functions and Refactoring](https://github.com/4GeeksAcademy/master-python-functions-exercises/blob/main/README.md): to review functions.
 
 ## Contributors
 

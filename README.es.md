@@ -68,7 +68,7 @@ Haz clic en **Run** para ejecutar tu `app.py` y en **Test** para evaluarlo.
 
 ## Sigue practicando
 
-- [Funciones y refactorización en Python](https://github.com/4GeeksAcademy/python-functions-refactoring-exercises/blob/main/README.es.md): para repasar funciones.
+- [Master Python: Funciones y refactorización](https://github.com/4GeeksAcademy/master-python-functions-exercises/blob/main/README.es.md): para repasar funciones.
 
 ## Colaboradores
 
