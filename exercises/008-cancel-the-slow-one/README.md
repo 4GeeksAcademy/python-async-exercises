@@ -10,7 +10,7 @@ await asyncio.sleep(1)
 task.cancel()
 ```
 
-When you wait for a cancelled task, Python raises a `CancelledError`. The code to react to it is **already written** in `app.py`, with `try` and `except`. You will learn how it works on Day 10.
+When you wait for a cancelled task, Python raises a `CancelledError`. The code to react to it is **already written** in `app.py`, with `try` and `except`. How it works is outside the scope of these exercises: leave it as it is.
 
 ## 📝 Instructions:
 

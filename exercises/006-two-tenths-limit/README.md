@@ -11,7 +11,7 @@ async with asyncio.timeout(1):
 
 `async with` is like the `with` you use to open files: it applies to the lines inside it. If they take longer than 1 second, Python stops waiting and raises a `TimeoutError`.
 
-The code to react to that error is **already written** in `app.py`: Python tries the lines inside `try` and, if the time runs out, it goes to `except TimeoutError`. You will learn how it works on Day 10.
+The code to react to that error is **already written** in `app.py`: Python tries the lines inside `try` and, if the time runs out, it goes to `except TimeoutError`. How it works is outside the scope of these exercises: leave it as it is.
 
 ## 📝 Instructions:
 

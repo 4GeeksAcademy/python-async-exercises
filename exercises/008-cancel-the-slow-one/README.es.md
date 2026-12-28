@@ -10,7 +10,7 @@ await asyncio.sleep(1)
 task.cancel()
 ```
 
-Cuando esperas una tarea cancelada, Python lanza un `CancelledError`. El código para reaccionar ya está **escrito** en `app.py`, con `try` y `except`. Aprenderás cómo funciona en el Día 10.
+Cuando esperas una tarea cancelada, Python lanza un `CancelledError`. El código para reaccionar ya está **escrito** en `app.py`, con `try` y `except`. Cómo funciona está fuera del alcance de estos ejercicios: déjalo como está.
 
 ## 📝 Instrucciones:
 
