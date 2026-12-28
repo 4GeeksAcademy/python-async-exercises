@@ -24,6 +24,6 @@ In this LearnPack you will work with programs that wait, and make them wait bett
 
 > **Exercises `003`, `005` and `010`:** write your prediction **before** you click Run. It's the best way to find out if you really understand what happens.
 
-Write the code yourself, without AI. You only need what you have already learned: functions, lists, loops, `async` and `await`.
+Write the code yourself. You can use AI to ask questions and to move forward when you get stuck, but don't ask it to write the code for you. You only need what you have already learned: functions, lists, loops, `async` and `await`.
 
 Click **Next →** in the top right corner when you are ready.

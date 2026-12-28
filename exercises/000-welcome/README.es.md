@@ -24,6 +24,6 @@ En este LearnPack vas a trabajar con programas que esperan y hacer que esperen m
 
 > **Ejercicios `003`, `005` y `010`:** escribe tu predicción **antes** de hacer clic en Run. Es la mejor forma de saber si de verdad entiendes lo que pasa.
 
-Escribe tú el código, sin IA. Solo necesitas lo que ya aprendiste: funciones, listas, bucles, `async` y `await`.
+Escribe tú el código. Puedes usar la IA para hacer consultas y para avanzar cuando te atasques, pero no le pidas que escriba el código por ti. Solo necesitas lo que ya aprendiste: funciones, listas, bucles, `async` y `await`.
 
 Haz clic en **Next →** en la esquina superior derecha cuando quieras empezar.
